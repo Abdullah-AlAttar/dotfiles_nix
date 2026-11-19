@@ -6,6 +6,9 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    # Pinned to the last nixpkgs with r2modman 3.2.20 (3.2.21 breaks mod downloads).
+    # Remove once nixpkgs ships a fixed r2modman.
+    nixpkgs-r2modman.url = "github:nixos/nixpkgs/9bd680800a284b524d3a5829ba8d9cde3a1da1cd";
 
     flake-parts.url = "github:hercules-ci/flake-parts";
     import-tree.url = "github:vic/import-tree";

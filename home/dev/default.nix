@@ -45,5 +45,7 @@
 
     nodejs_24
     bun
+    typescript
+    typescript-language-server
   ];
 }

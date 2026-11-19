@@ -1,4 +1,4 @@
-{...}: {
+{inputs, ...}: {
   flake.nixosModules.gaming = {pkgs, ...}: {
     # Steam — system-level config required for proper 32-bit/Proton/hardware support
     programs.gamescope.enable = true;
@@ -32,7 +32,8 @@
       # GUI tool to install/manage Proton-GE versions into Steam's compatibilitytools.d
       protonup-qt
       # Mod manager for Thunderstore games (Lethal Company, Risk of Rain 2, etc.)
-      r2modman
+      # Pinned to 3.2.20 via nixpkgs-r2modman input (3.2.21 mod downloads broken)
+      inputs.nixpkgs-r2modman.legacyPackages.${pkgs.stdenv.hostPlatform.system}.r2modman
     ];
   };
 }
