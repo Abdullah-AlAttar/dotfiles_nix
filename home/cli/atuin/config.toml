@@ -248,6 +248,16 @@ records = true
 ## The port that should be used for TCP on non unix systems
 # tcp_port = 8889
 
+[threads]
+## Capture coding agent sessions (Claude Code, Codex, ...) into Atuin's encrypted store.
+## Needs the daemon (programs.atuin.daemon.enable in default.nix).
+## Browse with `atuin threads`, resume with `atuin resume`.
+## Key is `capture` in atuin 18.24.8 (what `atuin config enable threads` writes).
+## The docs show `enabled`, which this version ignores.
+capture = true
+## Keep only tool names and failure status, no tool inputs, outputs or diffs.
+# capture_tools = false
+
 # [theme]
 ## Color theme to use for rendering in the terminal.
 ## There are some built-in themes, including the base theme ("default"),
