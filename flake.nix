@@ -62,6 +62,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     dbflux.url = "github:0xErwin1/dbflux";
+    hunk = {
+      url = "github:modem-dev/hunk";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     # herdr-gpui = {
     #   url = "github:penso/herdr-gpui";
     #   inputs.nixpkgs.follows = "nixpkgs";

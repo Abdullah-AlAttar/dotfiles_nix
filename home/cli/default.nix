@@ -5,6 +5,7 @@
     ./starship
     ./atuin
     ./herdr
+    ./hunk
     ./helix
     ./fresh-editor
     ./nixvim
