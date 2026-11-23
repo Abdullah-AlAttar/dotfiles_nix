@@ -3,5 +3,13 @@
 { inputs, ... }: {
   imports = [ inputs.hunk.homeManagerModules.default ];
 
-  programs.hunk.enable = true;
+  programs.hunk = {
+    enable = true;
+    settings = {
+      theme = "terminal";
+      mode = "split";
+      line_numbers = true;
+      tab_width = 4;
+    };
+  };
 }
