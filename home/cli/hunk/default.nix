@@ -10,6 +10,7 @@
       mode = "split";
       line_numbers = true;
       tab_width = 4;
+      agent_notes = true;
     };
   };
 }
