@@ -9,6 +9,9 @@
     # Pinned to the last nixpkgs with r2modman 3.2.20 (3.2.21 breaks mod downloads).
     # Remove once nixpkgs ships a fixed r2modman.
     nixpkgs-r2modman.url = "github:nixos/nixpkgs/9bd680800a284b524d3a5829ba8d9cde3a1da1cd";
+    # Pinned to hadolint 2.14.0 — 2.15.1 fails to build against GHC 9.12.4
+    # (`time >=1.12.2 && <1.14` unsatisfiable). Remove once nixpkgs fixes hadolint.
+    nixpkgs-hadolint.url = "github:nixos/nixpkgs/55ba7f49ef2962b42cbd126522b7df5f95037679";
 
     flake-parts.url = "github:hercules-ci/flake-parts";
     import-tree.url = "github:vic/import-tree";
