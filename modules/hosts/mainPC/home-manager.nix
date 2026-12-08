@@ -76,6 +76,8 @@ in
             calibre
             gh
             harper
+            # Hearthstone Linux launcher (GTK4 manager for the Unity client)
+            inputs.hearthstone-linux-gui.packages.${pkgs.stdenv.hostPlatform.system}.default
           ]
           ++ (with inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}; [
             opencode

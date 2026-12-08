@@ -69,6 +69,12 @@
       url = "github:modem-dev/hunk";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    # Native GTK4 Hearthstone launcher (installs/runs the Linux Unity client).
+    # Opt-in per host — currently only mainPC.
+    hearthstone-linux-gui = {
+      url = "github:DawnMagnet/hearthstone-linux-gui";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     # herdr-gpui = {
     #   url = "github:penso/herdr-gpui";
     #   inputs.nixpkgs.follows = "nixpkgs";
